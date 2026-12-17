@@ -27,17 +27,17 @@ def show():
     careers = get_facts("career")
     if careers:
         career_id = careers[0]["id"]
-        label.config(text=texts["okno"]["wynik"] + "\n" + texts["wnioski"][career_id])
+        label.config(text=texts["window"]["result"] + "\n" + texts["careers"][career_id])
         next_button.config(state="disabled")
         return
 
     question_id = get_facts("ask")[0]["question"]
     current = [q for q in get_facts("question") if q["id"] == question_id][0]
-    label.config(text=texts["pytania"][question_id])
+    label.config(text=texts["questions"][question_id])
 
     selected.set("")
     for option in current["options"]:
-        option_text = texts["odpowiedzi"][option]
+        option_text = texts["answers"][option]
         tk.Radiobutton(options_frame, text=option_text, value=option, variable=selected, tristatevalue="brak").pack(anchor="w")
 
     next_button.config(state="normal")
@@ -50,7 +50,7 @@ def next_question():
 
     env.find_template("answer").assert_fact(
         question=current["id"],
-        values=(clips.Symbol(answer),))
+        value=clips.Symbol(answer))
     env.run()
     show()
 
@@ -63,7 +63,7 @@ def restart():
 
 # --- okno ---
 window = tk.Tk()
-window.title(texts["okno"]["tytul"])
+window.title(texts["window"]["title"])
 window.geometry("600x400")
 
 label = tk.Label(window, font=("Arial", 16), wraplength=550, justify="left")
@@ -74,9 +74,9 @@ options_frame.pack(padx=20, anchor="w")
 
 selected = tk.StringVar()
 
-next_button = tk.Button(window, text=texts["okno"]["dalej"], command=next_question)
+next_button = tk.Button(window, text=texts["window"]["next"], command=next_question)
 next_button.pack(pady=20)
-tk.Button(window, text=texts["okno"]["od_nowa"], command=restart).pack()
+tk.Button(window, text=texts["window"]["restart"], command=restart).pack()
 
 restart()
 window.mainloop()

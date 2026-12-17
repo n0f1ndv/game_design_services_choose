@@ -1,12 +1,12 @@
 {
-  "okno": {
-    "tytul": "Kariera w branży gier – system ekspercki",
-    "dalej": "Dalej",
-    "wstecz": "Wstecz",
-    "od_nowa": "Od nowa",
-    "wynik": "Twoja ścieżka kariery:"
+  "window": {
+    "title": "Kariera w branży gier – system ekspercki",
+    "next": "Dalej",
+    "back": "Wstecz",
+    "restart": "Od nowa",
+    "result": "Twoja ścieżka kariery:"
   },
-  "pytania": {
+  "questions": {
     "love-money": "Czy kochasz pieniądze?",
     "productive-work": "Czy lubisz produktywną pracę?",
     "can-code": "Czy umiesz programować?",
@@ -47,7 +47,7 @@
     "mind-errors": "Czy przeszkadzają ci błędy w tym schemacie?",
     "choose-company": "Czy chcesz sam(a) wybierać, z kim spędzasz czas?"
   },
-  "odpowiedzi": {
+  "answers": {
     "yes": "Tak",
     "no": "Nie",
     "rusty": "Cóż… to było dawno temu",
@@ -55,7 +55,7 @@
     "korea": "Tak, z Korei",
     "china": "Tak, z Chin"
   },
-  "wnioski": {
+  "careers": {
     "game-critic": "Krytyk gier",
     "game-reviewer": "Recenzent gier",
     "marketer": "Marketingowiec",
