@@ -4,6 +4,7 @@ Radosław Bogusławski 163984
 Wiktoria Paszko 164359
 
 ## Description
+![Diagram](res/GameDesignServicesChoose.decision-flowchart.jpg)
 
 ## Usage
 Create virtual environment:
