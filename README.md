@@ -9,6 +9,9 @@ Wiktoria Paszko 164359
 Create virtual environment:
 `python -m venv venv`
 
+Activate virtual environment:
+`source venv/bin/activate`
+
 Install required modules:
 `pip install -r requirements.txt`
 
